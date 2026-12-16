@@ -1,8 +1,8 @@
 # nested-json-flattener-csv
 
-![make.fun](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce.svg)
-![rank](https://make.fun/badge/ghalydongdong/nested-json-flattener-csv/rank.svg)
-![reward](https://make.fun/badge/ghalydongdong/nested-json-flattener-csv/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
+[![rank](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/ghalydongdong/nested-json-flattener-csv/rank.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
+[![reward](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/ghalydongdong/nested-json-flattener-csv/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
 
 Flattens a JSON array of nested objects into CSV with dotted column names. All logic lives directly in `main.ts` (plain JavaScript syntax, valid TypeScript, Node 22+). Reads `/input/<id>.in` (stdin fallback) and writes CSV to `/output/<id>.out`.
 
